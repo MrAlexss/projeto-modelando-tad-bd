@@ -1,10 +1,6 @@
-
 #ifndef CONEXAO_H
 #define CONEXAO_H
-
 #include <mysql.h>
-
-MYSQL *conectarBanco(void);
-void fecharConexao(MYSQL *conexao);
-
+MYSQL *conectar_banco(void);
+void fechar_conexao(MYSQL *conexao);
 #endif
